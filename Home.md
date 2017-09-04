@@ -22,15 +22,15 @@ __Remote Login URL__: An absolute path to your login page.
 
 1. Have a conversation with Tourbuzz to ensure SSO is the right solution.
 1. Tourbuzz SSO only works for providers with a custom tour domain configured. [Configure it now!](http://www.tourbuzz.net/panel/provider/edit#tour-setup)
-1. Have Tourbuzz generate a shared key and Tourbuzz will share it with you.
+1. Have Tourbuzz generate a shared key and Tourbuzz will _share_ it with you.
 1. Prepare your remote login URL and share it with Tourbuzz.
-1. Once Tourbuzz confirms your SSO configurations are deployed, you should be ready to start implementation.
+1. Once Tourbuzz confirms your SSO configurations are deployed, you should be ready to begin implementation.
 
 ## Process
 
 1. An unauthenticated customer clicks a link to the Tourbuzz Client Panel.
 1. Tourbuzz SSO mechanism recognizes the custom tour domain, SSO is configured, and that the user is not authenticated.
-1. The user is redirected to the remote login URL (configured by Tourbuzz, please contact us if this needs changed)
+1. The user is redirected to your remote login URL (configured by Tourbuzz, please contact us if this needs changed)
 1. A script on your side authenticates the user
 1. Your script builds a JWT token and redirects your customer back to Tourbuzz with the token in a GET param (`jwt`)
 1. Tourbuzz will check the token and its contents, if valid the customer will be authenticated and have access to their Client Panel
