@@ -80,7 +80,7 @@ function getToken($tourbuzzCustomerId)
     $sharedKey = '[your shared key]';
     $signer = new \Lcobucci\JWT\Signer\Hmac\Sha256();
 
-    return (new Builder())
+    return (new \Lcobucci\JWT\Builder())
         ->setIssuedAt(time()) // Configures the time that the token was issue (iat claim)
         ->set('customerId', $tourbuzzCustomerId)
         ->sign($signer, $sharedKey)
